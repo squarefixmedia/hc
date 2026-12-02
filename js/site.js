@@ -67,6 +67,7 @@ $$('[data-tabs]').forEach((group) => {
   const panels = tabs.map((t) => document.getElementById(t.getAttribute('aria-controls')));
   const select = (tab) => {
     tabs.forEach((t, k) => { const on = t === tab; t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1; panels[k].hidden = !on; });
+    window.dispatchEvent(new Event('resize')); // re-frame photos in the newly shown panel
   };
   tabs.forEach((t, k) => {
     t.addEventListener('click', () => select(t));

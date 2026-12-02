@@ -682,3 +682,37 @@ img[data-focus]{transition:object-position .3s ease}
 .champ:not(.champ--feature) .champ__tag{z-index:1}
 .champs__grid{grid-auto-rows:auto}
 @media (max-width:1180px){.champ--feature{min-height:460px}}
+
+/* v2.9 - Honour roll */
+#honours .tabs{margin:4px 0 26px}
+.hon{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.hon__card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.hon__card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(0,0,0,.08)}
+.hon__img{aspect-ratio:4/3;background:var(--tint);overflow:hidden}
+.hon__img img{width:100%;height:100%;object-fit:cover}
+.hon__body{padding:18px 20px 22px}
+.hon__tag{display:inline-block;padding:4px 10px;border-radius:999px;background:#F6EEDC;color:#6B4E12;font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase}
+.hon__card h3,.honq h3{margin:10px 0 0;font-family:var(--display);font-weight:500;font-size:20px;line-height:1.25}
+.hon__card p{margin:8px 0 0;font-size:14.5px;line-height:1.55;color:var(--ink-3)}
+.hon__card b,.honq b{color:var(--ink)}
+.honq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);border-radius:14px;overflow:hidden;background:var(--tint)}
+.honq__img{min-height:420px;position:relative}
+.honq__img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.honq__body{padding:44px 48px;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.honq h3{font-size:clamp(24px,2.4vw,32px);margin:0}
+.honq p{margin:0;font-size:16px;line-height:1.6}
+.honq blockquote{margin:8px 0 6px;padding-left:18px;border-left:3px solid var(--red);font-family:var(--display);font-size:clamp(19px,1.8vw,23px);line-height:1.4}
+.honq cite{display:block;margin-top:8px;font:600 13.5px var(--body);font-style:normal;color:var(--ink-3)}
+@media (max-width:1000px){.hon{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){.honq{grid-template-columns:minmax(0,1fr)}.honq__img{min-height:0;aspect-ratio:1/1}.honq__body{padding:26px 22px}}
+@media (max-width:640px){
+  .hon{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -20px;padding:0 20px 8px}
+  .hon__card{flex:0 0 82%;scroll-snap-align:start}
+}
+/* text-only champion card */
+.champ.champ--text{justify-content:flex-end;background:radial-gradient(circle at 85% 10%,rgba(201,164,92,.35),transparent 55%),linear-gradient(160deg,#2A2112,#141414 70%);border:1px solid #3a3020;min-height:300px}
+.champ--text .champ__body{padding:64px 22px 22px}
+.champ--text h3{font-size:clamp(24px,2.2vw,30px)}
+.champ__kicker{margin:0 0 8px!important;color:var(--gold)!important;font-size:12px!important;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.honq .hon__tag{align-self:flex-start}
+@media (min-width:761px){.honq{grid-template-columns:minmax(0,.6fr) minmax(0,1.4fr)}}
