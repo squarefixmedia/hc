@@ -260,3 +260,45 @@ $$('[data-carousel]').forEach((wrap) => {
   show(0);
   if (!reduceMotion) setPlay(true);
 })();
+
+/* ---------- Smart image framing ----------
+   Every photo with data-focus="x y" (the faces' position, 0-1) is positioned so the faces
+   land in the visible part of its box - above the hero card, above captions, beside text -
+   on every screen size. Re-runs on resize. */
+(() => {
+  const imgs = $$('img[data-focus]');
+  if (!imgs.length) return;
+  const mobile = () => window.innerWidth < 900;
+  const target = (img) => {
+    if (img.classList.contains('hero__slide')) {
+      const hero = img.closest('.hero'), card = $('.hero__card', hero);
+      const top = card.getBoundingClientRect().top - hero.getBoundingClientRect().top;
+      return [0.5, Math.max(0.12, (top * 0.5) / hero.clientHeight)];
+    }
+    if (img.closest('.reel')) return [0.5, 0.32];
+    if (img.closest('.champ:not(.champ--feature)')) return [0.5, 0.45];
+    if (img.closest('.why__tile, .acard, .champ')) return [0.5, 0.3];
+    if (img.closest('.phero')) return window.innerWidth < 640 ? [0.5, 0.42] : mobile() ? [0.5, 0.3] : [0.66, 0.4];
+    if (img.closest('.cta')) return window.innerWidth < 640 ? [0.5, 0.45] : mobile() ? [0.5, 0.2] : [0.76, 0.45];
+    if (img.closest('.tour__stage')) return mobile() ? [0.5, 0.3] : [0.64, 0.38];
+    if (img.closest('.stu__photo')) return [0.5, 0.42];
+    if (img.closest('.split__img')) return [0.5, 0.4];
+    return [0.5, 0.4];
+  };
+  const place = (img) => {
+    const w = img.clientWidth, h = img.clientHeight, iw = img.naturalWidth, ih = img.naturalHeight;
+    if (!w || !h || !iw || !ih) return;
+    const [fx, fy] = img.dataset.focus.split(' ').map(Number);
+    const [tx, ty] = target(img);
+    const s = Math.max(w / iw, h / ih), rw = iw * s, rh = ih * s;
+    const clamp = (v, lo) => Math.min(0, Math.max(lo, v));
+    const x = clamp(tx * w - fx * rw, w - rw), y = clamp(ty * h - fy * rh, h - rh);
+    img.style.objectPosition = x.toFixed(1) + 'px ' + y.toFixed(1) + 'px';
+  };
+  const ro = new ResizeObserver((es) => es.forEach((e) => place(e.target)));
+  imgs.forEach((img) => {
+    if (img.complete) place(img); else img.addEventListener('load', () => place(img), { once: true });
+    ro.observe(img);
+  });
+  window.addEventListener('resize', () => imgs.filter((i) => i.classList.contains('hero__slide')).forEach(place));
+})();
