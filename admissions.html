@@ -31,7 +31,8 @@
     <div class="utility__links">
       <!-- EDIT: link to the college's online fee payment page -->
       <a href="#">Online Payment</a>
-      <a href="admissions.html#steps">Admission Procedure</a>
+      <a href="admissions.html#procedure">Admission Procedure</a>
+      <a href="fees.html">Fees</a>
       <a href="tel:+917122532004">+91-712-2532004</a>
     </div>
   </div>
@@ -47,9 +48,10 @@
     <nav class="nav" id="nav" aria-label="Main">
       <a href="about.html">About</a>
       <a href="programmes.html">Academics</a>
+      <a href="courses.html">All Courses</a>
       <a href="admissions.html" aria-current="page">Admissions</a>
       <a href="campus-tour.html">Campus Tour</a>
-      <a href="index.html#life">Student Life</a>
+      <a href="student-life.html">Student Life</a>
       <a href="alumni.html">Alumni</a>
       <a href="news.html">News</a>
     </nav>
@@ -96,17 +98,32 @@
   </div>
 </section>
 
-<section class="tint section" id="steps">
+<section class="tint section" id="procedure">
+  <span id="steps"></span>
   <div class="container">
     <p class="label">How to apply</p>
-    <h2 class="h2">Four steps to Hislop</h2>
-    <p class="lead" style="margin-bottom:36px">Exact dates, eligibility and documents for each programme are published in the official admission notices below.</p>
+    <h2 class="h2">Online admission, step by step</h2>
+    <p class="lead" style="margin-bottom:30px">Admission is online through the college website. Here is the whole process, from registration to your ID card.</p>
     <div class="steps">
-      <div class="step reveal"><h3>Choose your programme</h3><p>Explore Junior College, UG, PG and Ph.D. options - or use the course finder.</p><a class="u-link" href="programmes.html" style="margin-top:12px">See programmes →</a></div>
-      <div class="step reveal"><h3>Check the schedule</h3><p>Download the admission schedule and merit-list notices for your programme.</p><a class="u-link" href="#notices" style="margin-top:12px">Notices →</a></div>
-      <div class="step reveal"><h3>Apply &amp; submit documents</h3><p>Follow the admission procedure in the notice and submit your application and documents.</p></div>
-      <div class="step reveal"><h3>Confirm &amp; pay fees online</h3><p>Once selected, confirm your seat and pay your fees through the college’s online payment.</p></div>
+      <div class="step reveal"><h3>Register &amp; fill the form</h3><p>On hislopcollege.ac.in, click <b>Online Admission</b> and register with your email, mobile, username and password. Sign in and fill in personal, contact, qualifying-exam and education details.</p></div>
+      <div class="step reveal"><h3>Upload &amp; submit</h3><p>Upload scanned original documents, choose your medium and subject group, add your photo and signature, preview and submit. Details can’t be changed after you submit.</p></div>
+      <div class="step reveal"><h3>Merit list &amp; verification</h3><p>Watch for the merit list on the college website, then bring your printed application and original documents for physical verification by the admission committee.</p></div>
+      <div class="step reveal"><h3>Pay fees &amp; collect ID</h3><p>Pay your fees online on the college website with your registered mobile number, then collect your college identity card from the office.</p></div>
     </div>
+    <div class="groups groups--2" style="margin-top:30px">
+      <div class="group"><h3>Documents to upload (scanned originals)</h3><ul>
+        <li>Colour passport-size photograph (up to 1 MB · jpg, jpeg, png)</li>
+        <li>Signature of student and parent (up to 1 MB)</li>
+        <li>Student’s Aadhaar card and father’s / mother’s Aadhaar card</li>
+        <li>Class 10 mark list and mark list of the qualifying exam</li>
+        <li>Leaving Certificate</li>
+        <li>Documents in jpg, jpeg, png or pdf, up to 1 MB each</li></ul></div>
+      <div class="group"><h3>Also needed if…</h3><ul>
+        <li><b>You are from a board other than the Maharashtra Board:</b> Migration &amp; Eligibility Certificate (or the receipt of your application for it - replace it later to confirm provisional admission)</li>
+        <li><b>You have a gap in education:</b> Gap Certificate</li>
+        <li><b>You are claiming a scholarship or concession:</b> the completed form with your admission form - <a href="fees.html#scholarships">see scholarships</a></li></ul></div>
+    </div>
+    <p style="margin-top:26px;display:flex;flex-wrap:wrap;gap:10px"><a class="btn btn--red" href="courses.html">Find your course</a><a class="btn btn--outline" href="fees.html">Fees &amp; scholarships</a></p>
   </div>
 </section>
 
@@ -122,7 +139,7 @@
       <a class="dl" href="#">UG Admission Schedule 2026-27<em>PDF</em></a>
       <a class="dl" href="#">PG Admission Schedule 2026-27<em>PDF</em></a>
       <a class="dl" href="#">Junior College Admission Notice 2026-27<em>PDF</em></a>
-      <a class="dl" href="#">Fees Structure<em>PDF</em></a>
+      <a class="dl" href="fees.html">Fees structure 2025-26<em>PAGE</em></a>
       <a class="dl" href="#">College Academic Calendar<em>PDF</em></a>
       <a class="dl" href="https://hislopcollege.ac.in/admission-procedure-for-phd/" target="_blank" rel="noopener">Ph.D. Admission Procedure<em>LINK</em></a>
     </div>
@@ -150,18 +167,12 @@
           <label class="field"><span>Email address</span><input name="email" type="email" autocomplete="email" required></label>
           <label class="field"><span>Programme</span><select name="program" required>
             <option value="">Choose a programme…</option>
-            <optgroup label="Junior College (Plus Two)">
-              <option>Junior College - Science</option><option>Junior College - Commerce</option><option>Junior College - Arts</option><option>H.S.C. Vocational</option>
-            </optgroup>
-            <optgroup label="Undergraduate">
-              <option>Bachelor of Science (B.Sc.)</option><option>Bachelor of Arts (B.A.)</option><option>Bachelor of Journalism (B.J.)</option><option>Bachelor of Commerce (B.Com.)</option><option>B.Com. in Computer Applications (BCCA)</option><option>Bachelor of Business Administration (BBA)</option><option>Bachelor of Computer Applications (BCA)</option><option>Bachelor of Vocation in Tourism (B.Voc.)</option>
-            </optgroup>
-            <optgroup label="Postgraduate">
-              <option>M.Sc.</option><option>M.Sc. Computer Science</option><option>M.A. English</option><option>M.A. Hindi</option><option>M.A. Psychology</option><option>M.A. Sociology</option><option>M.Com.</option><option>M.Com. Computer Management (M.C.C.M.)</option>
-            </optgroup>
-            <optgroup label="Research">
-              <option>Ph.D.</option>
-            </optgroup>
+            <optgroup label="Junior College"><option>Junior College - Science</option><option>Junior College - Commerce</option><option>Junior College - Arts</option><option>Junior College - H.S.C. Vocational</option></optgroup>
+            <optgroup label="Undergraduate"><option>Bachelor of Arts (B.A.)</option><option>Bachelor of Science (B.Sc.)</option><option>Bachelor of Commerce (B.Com.)</option><option>B.Com. (Computer Applications)</option><option>Bachelor of Business Administration (BBA)</option><option>Bachelor of Computer Applications (BCA)</option><option>Bachelor of Vocation in Tourism (B.Voc.)</option><option>Bachelor of Journalism (B.J.)</option></optgroup>
+            <optgroup label="Postgraduate"><option>M.A. English</option><option>M.A. Hindi</option><option>M.A. Psychology</option><option>M.A. Sociology</option><option>M.Sc. Botany</option><option>M.Sc. Biotechnology</option><option>M.Sc. Biochemistry</option><option>M.Sc. Chemistry</option><option>M.Sc. Computer Science</option><option>M.Sc. Mathematics</option><option>M.Sc. Physics</option><option>M.Sc. Zoology</option><option>Master of Commerce (M.Com.)</option><option>M.Com. (Computer Management)</option></optgroup>
+            <optgroup label="PG Diploma"><option>PG Diploma in Commercial Computer Application (PGDCCA)</option></optgroup>
+            <optgroup label="Research"><option>Ph.D. Research Centres</option></optgroup>
+            <optgroup label="Add-on & IGNOU"><option>Add-on Certificate Courses</option><option>IGNOU Study Centre (Code 36055)</option></optgroup>
           </select></label>
           <label class="field field--full"><span>Your question (optional)</span><textarea name="message" rows="3"></textarea></label>
           <button class="btn btn--red btn--lg" type="submit">Send enquiry →</button>
@@ -177,11 +188,15 @@
     <p class="label">Good to know</p>
     <h2 class="h2" style="margin-bottom:28px">Frequently asked questions</h2>
     <div class="faq">
-      <details><summary>Which programmes can I apply for?</summary><p>Junior College (Std. XI &amp; XII) in Science, Commerce, Arts and H.S.C. Vocational; 8 undergraduate programmes; 16 postgraduate programmes; Ph.D.; and certificate courses. <a href="programmes.html">See all programmes</a>.</p></details>
+      <details><summary>Which programmes can I apply for?</summary><p>Junior College (Std. XI &amp; XII) in Science, Commerce, Arts and H.S.C. Vocational; 8 undergraduate programmes; 16 postgraduate programmes; Ph.D.; and certificate courses. <a href="courses.html">See every course in detail</a>.</p></details>
       <details><summary>Is Hislop College accredited?</summary><p>Yes. Hislop College is NAAC re-accredited with an ‘A’ grade (CGPA 3.20), affiliated to RTM Nagpur University, and holds UGC Heritage status.</p></details>
       <details><summary>Where is the campus?</summary><p>Temple Road, Civil Lines, Nagpur - 440 001, Maharashtra. <a href="https://www.google.com/maps/search/?api=1&amp;query=Hislop+College+Temple+Road+Civil+Lines+Nagpur" target="_blank" rel="noopener">Open in Google Maps</a>.</p></details>
       <details><summary>Can I see the campus before applying?</summary><p>Yes - take our <a href="campus-tour.html">virtual campus tour</a> from your phone, or call the office on +91-712-2532004 to plan a visit.</p></details>
-      <details><summary>How do I pay fees?</summary><p>Fees can be paid through the college’s Online Payment facility once your admission is confirmed.</p></details>
+      <details><summary>How do I pay fees?</summary><p>Fees are paid online on the college website using your registered mobile number, once your admission is confirmed. <a href="fees.html">See the fee tables</a>.</p></details>
+      <details><summary>What attendance is required?</summary><p>At least 75% in every subject, including practicals. Students below 75% may not be allowed to sit the Board / University exams. <a href="student-support.html#rules">College rules</a>.</p></details>
+      <details><summary>Can I get a refund if I leave?</summary><p>50% of the fees is refunded if you leave before the last date of admission set by the University / Board; after that there is no refund. <a href="fees.html#refunds">Refund rules</a>.</p></details>
+      <details><summary>Is there a hostel?</summary><p>Yes - an on-campus hostel for girls. Ask the college office about availability.</p></details>
+      <details><summary>Is there a uniform?</summary><p>Junior College (Std. XI &amp; XII) students wear the college uniform; details are given at admission.</p></details>
     </div>
   </div>
 </section>
@@ -203,6 +218,9 @@
         <ul>
           <li><a href="about.html">About Hislop</a></li>
           <li><a href="programmes.html">Programmes</a></li>
+          <li><a href="courses.html">All courses (A-Z)</a></li>
+          <li><a href="fees.html">Fees &amp; scholarships</a></li>
+          <li><a href="student-support.html">Student support</a></li>
           <li><a href="admissions.html">Admissions 2026-27</a></li>
           <li><a href="campus-tour.html">Virtual campus tour</a></li>
           <li><a href="alumni.html">Alumni &amp; HISCAAN</a></li>

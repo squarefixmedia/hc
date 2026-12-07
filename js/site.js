@@ -83,30 +83,31 @@ $$('[data-tabs]').forEach((group) => {
 (() => {
   const root = $('#finder');
   if (!root) return;
+  // [name, detail, course page]
   const PROGRAMMES = {
     after10: {
-      science: [['Junior College - Science', 'Std. XI & XII']],
-      tech: [['Junior College - Science', 'Std. XI & XII'], ['H.S.C. Vocational', 'Std. XI & XII · ask the office for current trades']],
-      business: [['Junior College - Commerce', 'Std. XI & XII']],
-      media: [['Junior College - Arts', 'Std. XI & XII']],
-      people: [['Junior College - Arts', 'Std. XI & XII']],
-      travel: [['Junior College - Commerce', 'Std. XI & XII'], ['H.S.C. Vocational', 'Std. XI & XII · ask the office for current trades']],
+      science: [['Junior College - Science', 'Std. XI & XII · PCM / PCB', 'course-jc-science.html']],
+      tech: [['Junior College - Science', 'Std. XI & XII · bifocal Computer Science / Electronics', 'course-jc-science.html'], ['Junior College - H.S.C. Vocational', 'Std. XI & XII · Fisheries Technology', 'course-jc-vocational.html']],
+      business: [['Junior College - Commerce', 'Std. XI & XII', 'course-jc-commerce.html']],
+      media: [['Junior College - Arts', 'Std. XI & XII', 'course-jc-arts.html']],
+      people: [['Junior College - Arts', 'Std. XI & XII · Psychology, Sociology & more', 'course-jc-arts.html']],
+      travel: [['Junior College - Arts', 'Std. XI & XII · then B.Voc. Tourism', 'course-jc-arts.html'], ['Junior College - Commerce', 'Std. XI & XII', 'course-jc-commerce.html']],
     },
     after12: {
-      science: [['Bachelor of Science (B.Sc.)', '3 years · 9 science departments']],
-      tech: [['Bachelor of Computer Applications (BCA)', '3 years'], ['B.Com. in Computer Applications (BCCA)', '3 years']],
-      business: [['Bachelor of Commerce (B.Com.)', '3 years'], ['Bachelor of Business Administration (BBA)', '3 years']],
-      media: [['Bachelor of Journalism (B.J.)', '3 years'], ['Bachelor of Arts (B.A.)', '3 years · English, Hindi, Marathi & more']],
-      people: [['Bachelor of Arts (B.A.)', '3 years · Psychology, Sociology, Economics & more']],
-      travel: [['Bachelor of Vocation in Tourism (B.Voc.)', '3 years']],
+      science: [['Bachelor of Science (B.Sc.)', '4 years (NEP) · 10 majors', 'course-bsc.html']],
+      tech: [['Bachelor of Computer Applications (BCA)', '4 years · AI & ML or Data Science', 'course-bca.html'], ['B.Com. (Computer Applications)', 'Commerce + computers', 'course-bcom-ca.html']],
+      business: [['Bachelor of Commerce (B.Com.)', '4 years (NEP)', 'course-bcom.html'], ['Bachelor of Business Administration (BBA)', '4 years · AICTE', 'course-bba.html']],
+      media: [['Bachelor of Journalism (B.J.)', 'Since 1954', 'course-bj.html'], ['Bachelor of Arts (B.A.)', 'English, Hindi, Marathi & more', 'course-ba.html']],
+      people: [['Bachelor of Arts (B.A.)', 'Psychology, Sociology, Economics & more', 'course-ba.html']],
+      travel: [['Bachelor of Vocation in Tourism (B.Voc.)', '3 years · UGC recognised', 'course-bvoc-tourism.html']],
     },
     afterUG: {
-      science: [['M.Sc.', 'Botany · Chemistry · Biochemistry · Biotechnology · Zoology · Physics · Mathematics']],
-      tech: [['M.Sc. Computer Science', 'As per NEP'], ['M.Com. Computer Management (M.C.C.M.)', 'As per NEP']],
-      business: [['M.Com.', 'Business Studies · Accounting & Taxation']],
-      media: [['M.A. English', ''], ['M.A. Hindi', '']],
-      people: [['M.A. Psychology', ''], ['M.A. Sociology', '']],
-      travel: [['M.Com. Business Studies', 'A strong next step after B.Voc. Tourism']],
+      science: [['M.Sc. Chemistry', '28 seats', 'course-msc-chemistry.html'], ['M.Sc. Biotechnology', '30 seats', 'course-msc-biotechnology.html'], ['All 8 M.Sc. courses', 'Botany · Biochemistry · Zoology · Physics · Maths · CS', 'courses.html#postgraduate']],
+      tech: [['M.Sc. Computer Science', 'AI, ML, cloud, big data', 'course-msc-computer-science.html'], ['M.Com. (Computer Management)', 'formerly M.C.M.', 'course-mcom-cm.html'], ['PGDCCA', '1-year diploma, any graduate', 'course-pgdcca.html']],
+      business: [['Master of Commerce (M.Com.)', 'Accounting & Taxation · Business Studies', 'course-mcom.html']],
+      media: [['M.A. English', '80 seats', 'course-ma-english.html'], ['M.A. Hindi', 'with journalism & translation', 'course-ma-hindi.html']],
+      people: [['M.A. Psychology', 'Clinical or Industrial', 'course-ma-psychology.html'], ['M.A. Sociology', '160 seats · grant-in-aid', 'course-ma-sociology.html']],
+      travel: [['Master of Commerce (M.Com.)', 'Business Studies - a strong next step after B.Voc.', 'course-mcom.html']],
     },
   };
   let stage = null, interest = null;
@@ -115,8 +116,8 @@ $$('[data-tabs]').forEach((group) => {
     if (!stage || !interest) { out.innerHTML = '<p>Pick one option in each row to see programmes that fit you.</p>'; return; }
     const list = PROGRAMMES[stage][interest];
     out.innerHTML = '<p>Programmes at Hislop that fit you:</p><ul>' +
-      list.map(([n, d]) => '<li><b>' + n + '</b>' + (d ? '<span>' + d + '</span>' : '') + '</li>').join('') +
-      '</ul><a class="btn btn--red" href="admissions.html?program=' + encodeURIComponent(list[0][0]) + '#enquire">Enquire about ' + list[0][0].replace(/ - .*/, '') + ' →</a>';
+      list.map(([n, d, h]) => '<li><a href="' + h + '"><b>' + n + '</b>' + (d ? '<span>' + d + '</span>' : '') + '</a></li>').join('') +
+      '</ul><a class="btn btn--red" href="' + list[0][2] + '">See ' + list[0][0].replace(/ - .*/, '') + ' in detail →</a>';
   };
   $$('[data-stage]', root).forEach((b) => b.addEventListener('click', () => {
     stage = b.dataset.stage; $$('[data-stage]', root).forEach((x) => x.setAttribute('aria-pressed', String(x === b))); render();
@@ -182,7 +183,8 @@ $$('[data-carousel]').forEach((wrap) => {
     const select = $('select[name="program"]', form);
     const wanted = params.get('program');
     if (select && wanted) {
-      const match = Array.from(select.options).find((o) => o.text.toLowerCase().startsWith(wanted.toLowerCase().slice(0, 18)));
+      const opts = Array.from(select.options);
+      const match = opts.find((o) => o.text.toLowerCase() === wanted.toLowerCase()) || opts.find((o) => o.text.toLowerCase().startsWith(wanted.toLowerCase().slice(0, 18)));
       if (match) select.value = match.value || match.text;
     }
     const msg = $('.form__msg', form);
@@ -196,8 +198,8 @@ $$('[data-carousel]').forEach((wrap) => {
       });
       if (!ok) { msg.textContent = 'Please fill in every field (mobile number: 10 digits).'; return; }
       const d = new FormData(form);
-      const subject = 'Admission enquiry 2026-27 - ' + d.get('program');
-      const body = ['Full name: ' + d.get('name'), 'Mobile: ' + d.get('mobile'), 'Email: ' + d.get('email'), 'Programme: ' + d.get('program'), d.get('message') ? 'Message: ' + d.get('message') : ''].filter(Boolean).join('\n');
+      const subject = (d.get('email') ? 'Admission enquiry 2026-27 - ' : 'Call-back request 2026-27 - ') + d.get('program');
+      const body = ['Full name: ' + d.get('name'), 'Mobile: ' + d.get('mobile'), d.get('email') ? 'Email: ' + d.get('email') : 'Please call me back.', 'Programme: ' + d.get('program'), d.get('message') ? 'Message: ' + d.get('message') : ''].filter(Boolean).join('\n');
       location.href = 'mailto:' + ADMISSIONS_EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
       msg.textContent = 'Your email app should open with your details addressed to ' + ADMISSIONS_EMAIL + '. You can also call +91-712-2532004.';
     });
@@ -302,4 +304,137 @@ $$('[data-carousel]').forEach((wrap) => {
     ro.observe(img);
   });
   window.addEventListener('resize', () => imgs.filter((i) => i.classList.contains('hero__slide')).forEach(place));
+})();
+
+
+/* ---------- Course hub: search + filters ---------- */
+(() => {
+  const input = $('#chubSearch');
+  if (!input) return;
+  const cards = $$('.chub .ccard'), groups = $$('.chub__group'), count = $('#chubCount'), empty = $('#chubEmpty');
+  let lv = 'all', fc = 'all';
+  const apply = () => {
+    const q = input.value.trim().toLowerCase();
+    let n = 0;
+    groups.forEach((g) => {
+      const lvOk = lv === 'all' || g.dataset.level === lv || (lv === 'postgraduate' && g.dataset.level === 'pg');
+      let shown = 0;
+      $$('.ccard', g).forEach((c) => {
+        const ok = lvOk && (fc === 'all' || c.dataset.fac === fc || c.dataset.fac === 'all') && (!q || q.split(/\s+/).every((w) => c.dataset.words.includes(w)));
+        c.hidden = !ok; if (ok) shown++;
+      });
+      g.hidden = !shown; n += shown;
+      const badge = $('h2 small', g); if (badge) badge.textContent = shown;
+    });
+    // Ph.D. and short courses have no stream choice - hide the stream row there
+    const noStreams = lv === 'research' || lv === 'add-on';
+    const row = $('[data-fc]') && $('[data-fc]').parentElement;
+    if (row) row.hidden = noStreams;
+    // H.S.C. Vocational only exists after Class 10
+    const voc = $('[data-fc="vocational"]');
+    const vocOk = lv === 'all' || lv === 'junior';
+    if (voc) voc.hidden = !vocOk;
+    if (!vocOk && fc === 'vocational') { fc = 'all'; $$('[data-fc]').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.fc === 'all'))); return apply(); }
+    if (noStreams && fc !== 'all') { fc = 'all'; $$('[data-fc]').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.fc === 'all'))); return apply(); }
+    count.textContent = n + ' of ' + cards.length + ' courses';
+    empty.hidden = n > 0;
+  };
+  input.addEventListener('input', apply);
+  $$('[data-lv]').forEach((b) => b.addEventListener('click', () => { lv = b.dataset.lv; $$('[data-lv]').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); apply(); }));
+  $$('[data-fc]').forEach((b) => b.addEventListener('click', () => { fc = b.dataset.fc; $$('[data-fc]').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); apply(); }));
+  const h = location.hash.slice(1);
+  const pre = $('[data-lv="' + (h === 'pg' ? 'postgraduate' : h) + '"]');
+  if (pre) pre.click(); else apply();
+})();
+
+/* ---------- About timeline: show a photo for the year you hover / focus / scroll to ---------- */
+(() => {
+  const panel = $('.tlphoto');
+  if (!panel) return;
+  const img = $('img', panel), yr = $('figcaption b', panel), cap = $('figcaption span', panel);
+  const items = $$('.vline__item[data-img]');
+  let cur = null, t;
+  const show = (it) => {
+    if (it === cur) return;
+    cur = it; items.forEach((x) => x.classList.toggle('is-on', x === it));
+    panel.classList.add('is-swapping'); clearTimeout(t);
+    t = setTimeout(() => {
+      img.src = it.dataset.img; yr.textContent = $('b', it).textContent; cap.textContent = it.dataset.cap;
+      img.onload = () => panel.classList.remove('is-swapping');
+      if (img.complete) panel.classList.remove('is-swapping');
+    }, 180);
+  };
+  items.forEach((it) => { it.addEventListener('mouseenter', () => show(it)); it.addEventListener('focus', () => show(it)); });
+  // preload so swaps are instant
+  items.forEach((it) => { const p = new Image(); p.src = it.dataset.img; });
+  // on scroll, follow the item nearest the middle of the screen
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) show(e.target); }), { rootMargin: '-45% 0px -45% 0px' });
+  items.forEach((it) => io.observe(it));
+  show(items[0]);
+})();
+
+/* ---------- News: filter awards ---------- */
+(() => {
+  const btns = $$('[data-aw]');
+  if (!btns.length) return;
+  btns.forEach((b) => b.addEventListener('click', () => {
+    const k = b.dataset.aw;
+    btns.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    $$('.awgrid .aw').forEach((c) => { c.hidden = !(k === 'all' || c.dataset.cat === k); if (!c.hidden) c.classList.add('in'); });
+  }));
+})();
+
+/* ---------- Course hub: pathway steps filter the list ---------- */
+$$('[data-jump]').forEach((a) => a.addEventListener('click', (e) => {
+  const b = $('[data-lv="' + a.dataset.jump + '"]');
+  if (!b) return;
+  e.preventDefault(); b.click();
+  const t = $('#all'); if (t) t.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth' });
+}));
+
+/* Student Life: "I'm interested" buttons tick the sign-up form; the form opens an email (no server yet) */
+(() => {
+  const form = document.querySelector('form[data-clubjoin]');
+  if (!form) return;
+  const boxes = [...form.querySelectorAll('input[name="clubs"]')];
+  const sync = () => {
+    document.querySelectorAll('.cl__join').forEach((b) => {
+      const on = boxes.some((x) => x.checked && x.value === b.dataset.club);
+      b.setAttribute('aria-pressed', String(on));
+      b.querySelector('span').textContent = on ? 'Added to sign-up' : 'I’m interested';
+      b.closest('.cl').classList.toggle('is-picked', on);
+    });
+    const n = boxes.filter((x) => x.checked).length;
+    if (bar) {
+      bar.querySelector('[data-joincount]').textContent = n;
+      bar.querySelector('[data-joinword]').textContent = n === 1 ? 'club' : 'clubs';
+      bar.hidden = !n || formInView;
+    }
+  };
+  const bar = document.querySelector('[data-joinbar]');
+  let formInView = false;
+  if (bar && 'IntersectionObserver' in window) {
+    new IntersectionObserver(([e]) => { formInView = e.isIntersecting; sync(); }, { threshold: 0.2 }).observe(form);
+  }
+  document.querySelectorAll('.cl__join').forEach((b) => b.addEventListener('click', () => {
+    const box = boxes.find((x) => x.value === b.dataset.club);
+    if (box) { box.checked = !box.checked; sync(); }
+  }));
+  boxes.forEach((x) => x.addEventListener('change', sync));
+  const msg = form.querySelector('.form__msg');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    let ok = true;
+    form.querySelectorAll('input[required]').forEach((el) => {
+      const bad = !el.value.trim() || (el.pattern && !new RegExp('^' + el.pattern + '$').test(el.value.trim()));
+      el.closest('.field').classList.toggle('is-invalid', bad); if (bad) ok = false;
+    });
+    const picked = boxes.filter((x) => x.checked).map((x) => x.value);
+    if (!ok) { msg.textContent = 'Please fill in your name, a 10-digit mobile number and your course.'; return; }
+    if (!picked.length) { msg.textContent = 'Pick at least one club.'; return; }
+    const d = new FormData(form);
+    const body = `Name: ${d.get('name')}\nMobile: ${d.get('mobile')}\nCourse & year: ${d.get('course')}\nEmail: ${d.get('email') || '-'}\nClubs: ${picked.join(', ')}`;
+    window.location.href = 'mailto:info@hislopcollege.ac.in?subject=' + encodeURIComponent('Club sign-up: ' + d.get('name')) + '&body=' + encodeURIComponent(body);
+    msg.textContent = 'Thanks! Your email app will open with your sign-up ready to send.';
+  });
 })();

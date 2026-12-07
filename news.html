@@ -31,7 +31,8 @@
     <div class="utility__links">
       <!-- EDIT: link to the college's online fee payment page -->
       <a href="#">Online Payment</a>
-      <a href="admissions.html#steps">Admission Procedure</a>
+      <a href="admissions.html#procedure">Admission Procedure</a>
+      <a href="fees.html">Fees</a>
       <a href="tel:+917122532004">+91-712-2532004</a>
     </div>
   </div>
@@ -47,9 +48,10 @@
     <nav class="nav" id="nav" aria-label="Main">
       <a href="about.html">About</a>
       <a href="programmes.html">Academics</a>
+      <a href="courses.html">All Courses</a>
       <a href="admissions.html">Admissions</a>
       <a href="campus-tour.html">Campus Tour</a>
-      <a href="index.html#life">Student Life</a>
+      <a href="student-life.html">Student Life</a>
       <a href="alumni.html">Alumni</a>
       <a href="news.html" aria-current="page">News</a>
     </nav>
@@ -90,6 +92,7 @@
   <div class="container">
     <p class="label">Latest</p>
     <h2 class="h2" style="margin-bottom:36px">Highlights</h2>
+    <!-- INSTAGRAM FEED: to show new @hislopcollege posts automatically, paste the embed code from a feed widget (Behold, Elfsight, LightWidget or SnapWidget) here. Until then, add highlight cards below by hand. -->
     <div class="news">
       <article class="ncard reveal">
         <img class="ncard__img" src="images/news-best-teacher-card.jpg" alt="Dr. Hariom Puniyani receiving the Best Teacher Award at RTM Nagpur University’s Teacher’s Day ceremony" loading="lazy" data-focus="0.5 0.3">
@@ -144,48 +147,68 @@
 <section class="white section" id="achievements">
   <div class="container">
     <div class="head-row">
-      <div><p class="label">Honours</p><h2 class="h2">Awards &amp; prizes</h2><p class="lead">Wins by Hislop students, teachers and alumni at university, state, national and international level.</p></div>
+      <div><p class="label">Honours</p><h2 class="h2">Awards &amp; prizes</h2><p class="lead">Wins by Hislop students, teachers and alumni - on stage, on the field and in the exam hall.</p></div>
     </div>
-    <!-- EDIT: add new wins at the top -->
-    <div class="plist">
-      <div>Kunj Bais - Arts Topper, Nagpur Division, 95%<span>HSC (Class 12) 2026 · Junior College</span></div>
-      <div>Overall Runner-Up &amp; Overall Literary Trophy<span>Yuvarang 2026, RTMNU · Feb 2026 · 1st in Western Instrumental Solo, Indian Group Singing, Quiz and Lavani</span></div>
-      <div>Cdt. Rishabh Bimalwar - Republic Day Camp &amp; Parade, New Delhi<span>2 MAH Air Sqn NCC · Maharashtra contingent · 29 Dec 2025 - 29 Jan 2026</span></div>
-      <div>1st in Indian Classical Dance Solo, Quiz &amp; Creative Dance · 2nd in Classical Vocal Solo · 3rd in Skit<span>AIU 39th Central Zone Inter-University Youth Festival (UNIFESTS) 2025-26 · Indrani Indurkar, Srujan Nagdeve &amp; Liladhar Khurana, Chirag Shukla, Mohit Sarkar &amp; Avani Dhawankar</span></div>
-      <div>The Hislopian - 1st Prize (again) for the annual college magazine<span>RTMNU · Sept 2025</span></div>
-      <div>Shifa Ansari - Best Student of the Year (Cultural)<span>RTMNU · 2024-25 · B.A. Final Year</span></div>
-      <div>UGC-NET-JRF: Harshal Dokrimare · UGC-PhD: Vaishnavi Chawda, Shubham Lihitkar, Sachin Borkar<span>P.G. Department of Sociology · 2025</span></div>
-      <div>1st &amp; 3rd Prize, Sports Quiz<span>Sindhu Mahavidyalaya · Aug 2025</span></div>
-      <div>1st Prize, Group Song (Indian) &amp; Skit<span>38th AIU National Youth Festival "Utsav", Amity University, Noida · Mar 2025</span></div>
-      <div>Overall Runner-Up · 15 trophies<span>Yuvarang 2025, RTMNU · incl. Overall Dance &amp; Literary trophies</span></div>
-      <div>Indrani Indurkar - 1st Prize, Indian Classical Dance<span>Yuvarang 2025, RTMNU</span></div>
-      <div>Kamakshi Hampiholi - Best Student (Cultural) · Mohit Sarkar - Best Student (Overall)<span>RTMNU Best Student Awards · 2023-24</span></div>
-      <div>Overall Winner<span>Yuvarang 2024, RTMNU · 19-22 Mar 2024</span></div>
-      <div>Winners, AIU West Zone Inter-University Youth Festival<span>Association of Indian Universities · 2023-24</span></div>
-      <div>Top 5, Sa Re Ga Ma Pa<span>Zee TV</span></div>
+    <div class="awchips" role="group" aria-label="Filter awards"><button class="opt" data-aw="all" aria-pressed="true">All <small>29</small></button><button class="opt" data-aw="jc" aria-pressed="false">Junior College <small>7</small></button><button class="opt" data-aw="academic" aria-pressed="false">Academic <small>3</small></button><button class="opt" data-aw="cultural" aria-pressed="false">Cultural <small>9</small></button><button class="opt" data-aw="sports" aria-pressed="false">Sports <small>5</small></button><button class="opt" data-aw="ncc" aria-pressed="false">NCC <small>1</small></button><button class="opt" data-aw="faculty" aria-pressed="false">Faculty &amp; alumni <small>4</small></button></div>
+    <!-- EDIT: add new wins at the top (copy one <article>; data-cat = academic / cultural / sports / ncc / faculty) -->
+    <div class="awgrid">
+<article class="aw reveal" data-cat="jc"><div class="aw__img"><img src="images/jc-shantanu-fit.jpg" alt="" loading="lazy" data-focus="0.5 0.45"></div><div class="aw__body"><span class="aw__badge">AIR 13</span><span class="aw__cat">Junior College · May 2026</span><h3>Shantanu Girish Mundhada - AIR 13, CA Foundation</h3><p>Vidarbha Topper in the ICAI CA Foundation exam · Accounting 92, Business Laws 65, Quantitative Aptitude 97</p></div></article>
+<article class="aw reveal" data-cat="jc"><div class="aw__img"><img src="images/jc-safwat-urdu-fit.jpg" alt="" loading="lazy" data-focus="0.5 0.45"></div><div class="aw__body"><span class="aw__badge">1st</span><span class="aw__cat">Junior College · Sept 2026</span><h3>Safwat Kamila - Urdu Elocution Competition</h3><p>First prize at Anjuman High School &amp; Junior College, Nagpur</p></div></article>
+<article class="aw reveal" data-cat="jc"><div class="aw__img"><img src="images/jc-vaibhavi-fit.jpg" alt="" loading="lazy" data-focus="0.5 0.45"></div><div class="aw__body"><span class="aw__badge">99.89</span><span class="aw__cat">Junior College · NEET 2025</span><h3>Vaibhavi Shreevardhan Sapre - 99.89 percentile</h3><p>Among Maharashtra’s highest NEET scorers</p></div></article>
+<article class="aw reveal" data-cat="jc"><div class="aw__img"><img src="images/jc-brand-revival.jpg" alt="" loading="lazy" data-focus="0.49 0.284"></div><div class="aw__body"><span class="aw__badge">2nd</span><span class="aw__cat">Junior College · Oct 2025</span><h3>Brand Revival Plan Competition</h3><p>Class XI team · Tirpude College of Management</p></div></article>
+<article class="aw reveal" data-cat="jc"><div class="aw__img"><img src="images/jc-dps-quiz.jpg" alt="" loading="lazy" data-focus="0.487 0.327"></div><div class="aw__body"><span class="aw__badge">1st</span><span class="aw__cat">Junior College · Sept 2025</span><h3>Quiz Competition, DPS Mihan</h3><p>Safwat Kamila &amp; Ihina Mukherjee</p></div></article>
+<article class="aw reveal" data-cat="jc"><div class="aw__img"><img src="images/jc-quiz-hattrick.jpg" alt="" loading="lazy" data-focus="0.48 0.313"></div><div class="aw__body"><span class="aw__badge">3 in a row</span><span class="aw__cat">Junior College · Aug 2025</span><h3>National Semi-Finals - Materials Quiz (IIM)</h3><p>Prof. Brahma Prakash Memorial Materials Quiz, third year running: Ritesh Bhaskar Tarare, Janvi Nallawar, Mishel Amit Shinde, Parshwa Pankaj Tapar</p></div></article>
+<article class="aw reveal" data-cat="jc"><div class="aw__img"><img src="images/hon-kunj-bais-fit.jpg" alt="" loading="lazy" data-focus="0.5 0.45"></div><div class="aw__body"><span class="aw__badge">Topper</span><span class="aw__cat">Junior College · HSC 2026</span><h3>Kunj Bais - Arts Topper, Nagpur Division</h3><p>95% in the Class 12 board exams · Junior College</p></div></article>
+<article class="aw reveal" data-cat="cultural"><div class="aw__img"><img src="images/ach-yuvarang-2026.jpg" alt="" loading="lazy" data-focus="0.509 0.819"></div><div class="aw__body"><span class="aw__badge">Runner-Up</span><span class="aw__cat">Cultural · Feb 2026</span><h3>Overall Runner-Up &amp; Overall Literary Trophy</h3><p>Yuvarang 2026, RTMNU · 1st in Western Instrumental Solo, Indian Group Singing, Quiz and Lavani</p></div></article>
+<article class="aw reveal" data-cat="ncc"><div class="aw__img"><img src="images/hon-rishabh-ncc-fit.jpg" alt="" loading="lazy" data-focus="0.5 0.45"></div><div class="aw__body"><span class="aw__badge">R-Day</span><span class="aw__cat">NCC · Jan 2026</span><h3>Cdt. Rishabh Bimalwar - Republic Day Parade, New Delhi</h3><p>2 MAH Air Sqn NCC · Maharashtra contingent · Republic Day Camp, 29 Dec 2025 - 29 Jan 2026</p></div></article>
+<article class="aw reveal" data-cat="cultural"><div class="aw__img"><img src="images/ach-aiu-central-zone.jpg" alt="" loading="lazy" data-focus="0.51 0.268"></div><div class="aw__body"><span class="aw__badge">4 podiums</span><span class="aw__cat">Cultural · Dec 2025</span><h3>AIU Central Zone Youth Festival 2025-26</h3><p>1st: Indian Classical Dance (Indrani Indurkar), Quiz (Srujan Nagdeve &amp; Liladhar Khurana), Creative Dance (Chirag Shukla) · 2nd: Classical Vocal · 3rd: Skit</p></div></article>
+<article class="aw reveal" data-cat="cultural"><div class="aw__img"><img src="images/news-hislopian.jpg" alt="" loading="lazy" data-focus="0.5 0.3"></div><div class="aw__body"><span class="aw__badge">1st</span><span class="aw__cat">Cultural · Sept 2025</span><h3>The Hislopian wins first prize - again</h3><p>Annual college magazine, RTMNU Teacher’s Day ceremony</p></div></article>
+<article class="aw reveal" data-cat="academic"><div class="aw__img"><img src="images/hon-shifa-ansari-fit.jpg" alt="" loading="lazy" data-focus="0.5 0.45"></div><div class="aw__body"><span class="aw__badge">Best Student</span><span class="aw__cat">Academic · 2024-25</span><h3>Shifa Ansari - RTMNU Best Student of the Year (Cultural)</h3><p>B.A. Final Year</p></div></article>
+<article class="aw reveal" data-cat="academic"><div class="aw__img"><img src="images/hon-sociology-net-fit.jpg" alt="" loading="lazy" data-focus="0.5 0.45"></div><div class="aw__body"><span class="aw__badge">NET-JRF</span><span class="aw__cat">Academic · 2025</span><h3>P.G. Sociology: UGC-NET-JRF &amp; UGC-PhD</h3><p>Harshal Dokrimare (NET-JRF) · Vaishnavi Chawda, Shubham Lihitkar, Sachin Borkar (UGC-PhD)</p></div></article>
+<article class="aw reveal" data-cat="cultural"><div class="aw__img"><img src="images/ach-sindhu-quiz.jpg" alt="" loading="lazy"></div><div class="aw__body"><span class="aw__badge">1st &amp; 3rd</span><span class="aw__cat">Cultural · Aug 2025</span><h3>Sports Quiz, Sindhu Mahavidyalaya</h3><p>1st and 3rd prizes for Hislop quiz teams</p></div></article>
+
+<article class="aw reveal" data-cat="cultural"><div class="aw__img"><img src="images/ach-aiu-national-2025.jpg" alt="" loading="lazy" data-focus="0.5 0.45"></div><div class="aw__body"><span class="aw__badge">1st</span><span class="aw__cat">Cultural · Mar 2025</span><h3>AIU National Youth Festival "Utsav"</h3><p>1st in Group Song (Indian) and Skit · Amity University, Noida</p></div></article>
+<article class="aw reveal" data-cat="cultural"><div class="aw__img"><img src="images/ach-yuvarang-2025.jpg" alt="" loading="lazy" data-focus="0.501 0.57"></div><div class="aw__body"><span class="aw__badge">15 trophies</span><span class="aw__cat">Cultural · Feb 2025</span><h3>Overall Runner-Up, Yuvarang 2025</h3><p>Including the Overall Dance and Overall Literary trophies</p></div></article>
+<!-- EDIT: replace the illustration with a real photo when available -->
+<article class="aw reveal" data-cat="sports"><div class="aw__img aw__img--art"><img src="images/sport-powerlifting.svg" alt="Powerlifting illustration" loading="lazy"></div><div class="aw__body"><span class="aw__badge">Gold</span><span class="aw__cat">Sports · 2024-25</span><h3>Anjali Ambadare - Gold, RTMNU Powerlifting</h3><p>Individual gold at the university championship</p></div></article>
+<!-- EDIT: replace the illustration with a real photo when available -->
+<article class="aw reveal" data-cat="sports"><div class="aw__img aw__img--art"><img src="images/sport-boxing.svg" alt="Boxing illustration" loading="lazy"></div><div class="aw__body"><span class="aw__badge">Boxing</span><span class="aw__cat">Sports · 2024-25</span><h3>Boxing stars at Krida Mahotsav</h3><p>Mansi Nimje &amp; Anjali Pilawan</p></div></article>
+<article class="aw reveal" data-cat="academic"><div class="aw__img"><img src="images/hon-best-students-2023-24-fit.jpg" alt="" loading="lazy" data-focus="0.5 0.45"></div><div class="aw__body"><span class="aw__badge">Best Students</span><span class="aw__cat">Academic · 2023-24</span><h3>Kamakshi Hampiholi &amp; Mohit Sarkar</h3><p>RTMNU Best Student (Cultural) and Best Student (Overall)</p></div></article>
+<article class="aw reveal" data-cat="cultural"><div class="aw__img"><img src="images/ach-yuvarang-2024-team.jpg" alt="" loading="lazy" data-focus="0.538 0.466"></div><div class="aw__body"><span class="aw__badge">Winner</span><span class="aw__cat">Cultural · Mar 2024</span><h3>Overall Winner, Yuvarang 2024</h3><p>RTMNU inter-collegiate youth festival, 19-22 March 2024</p></div></article>
+<!-- EDIT: replace the illustration with a real photo when available -->
+<article class="aw reveal" data-cat="sports"><div class="aw__img aw__img--art"><img src="images/sport-badminton.svg" alt="Badminton illustration" loading="lazy"></div><div class="aw__body"><span class="aw__badge">Winner</span><span class="aw__cat">Sports · 2023-24</span><h3>Men’s Badminton - double winners</h3><p>RTMNU Badminton Tournament and DNC Krida Mahotsav</p></div></article>
+<!-- EDIT: replace the illustration with a real photo when available -->
+<article class="aw reveal" data-cat="sports"><div class="aw__img aw__img--art"><img src="images/sport-football.svg" alt="Football illustration" loading="lazy"></div><div class="aw__body"><span class="aw__badge">Winner</span><span class="aw__cat">Sports · 2023-24</span><h3>Men’s Football - RTMNU champions</h3><p>Winner, RTMNU Football Tournament · Women’s team: runner-up, DNC Krida Mahotsav</p></div></article>
+<!-- EDIT: replace the illustration with a real photo when available -->
+<article class="aw reveal" data-cat="sports"><div class="aw__img aw__img--art"><img src="images/sport-sepak.svg" alt="Sepak takraw illustration" loading="lazy"></div><div class="aw__body"><span class="aw__badge">Winner</span><span class="aw__cat">Sports · 2023-24</span><h3>Women’s Sepak Takraw - RTMNU champions</h3><p>Winner, RTMNU Sepak Takraw Tournament</p></div></article>
+<article class="aw reveal" data-cat="cultural"><div class="aw__img"><img src="images/ach-aiu-west-zone.jpg" alt="" loading="lazy" data-focus="0.5 0.33"></div><div class="aw__body"><span class="aw__badge">Winner</span><span class="aw__cat">Cultural · 2023-24</span><h3>AIU West Zone Youth Festival</h3><p>Association of Indian Universities inter-university festival</p></div></article>
+<article class="aw reveal" data-cat="cultural"><div class="aw__img"><img src="images/ach-saregamapa-2.jpg" alt="" loading="lazy" data-focus="0.52 0.3"></div><div class="aw__body"><span class="aw__badge">Top 5</span><span class="aw__cat">Cultural · TV</span><h3>Top 5 on Sa Re Ga Ma Pa</h3><p>A Hislop voice among the final five on Zee TV</p></div></article>
+<article class="aw reveal" data-cat="faculty"><div class="aw__img"><img src="images/fac-supantha.jpg" alt="" loading="lazy" data-focus="0.534 0.426"></div><div class="aw__body"><span class="aw__badge">Lifetime</span><span class="aw__cat">Faculty &amp; alumni · 2025</span><h3>Dr. Supantha Bhattacharya - Lifetime Achievement Award for Theatre</h3><p>Akhil Bharatiya Marathi Natya Parishad · Director of PG &amp; Convenor, Hislop Performing Arts</p></div></article>
+<article class="aw reveal" data-cat="faculty"><div class="aw__img"><img src="images/fac-prantik.jpg" alt="" loading="lazy" data-focus="0.547 0.195"></div><div class="aw__body"><span class="aw__badge">1st</span><span class="aw__cat">Faculty &amp; alumni · 2025</span><h3>Dr. Prantik Banerjee - Wingword International Poetry Competition</h3><p>First prize · Department of English</p></div></article>
+<article class="aw reveal" data-cat="faculty"><div class="aw__img"><img src="images/news-best-teacher-card.jpg" alt="" loading="lazy" data-focus="0.5 0.3"></div><div class="aw__body"><span class="aw__badge">Award</span><span class="aw__cat">Faculty &amp; alumni · Teacher’s Day</span><h3>Dr. Hariom Puniyani - Best Teacher Award</h3><p>RTM Nagpur University</p></div></article>
+<article class="aw reveal" data-cat="faculty"><div class="aw__img"><img src="images/alum-prasenjit-yadav.jpg" alt="" loading="lazy" data-focus="0.395 0.466"></div><div class="aw__body"><span class="aw__badge">Nat Geo</span><span class="aw__cat">Faculty &amp; alumni · Alumni</span><h3>Prasenjit Yadav - “Photographer’s Photographer Award”</h3><p>National Geographic · Hislop Biotechnology alumnus</p></div></article>
     </div>
-    <h3 class="h3" style="margin-top:44px">Faculty &amp; alumni honours</h3>
-    <div class="plist" style="margin-top:14px">
-      <div>Prof. Supantha Bhattacharya - Lifetime Achievement Award for Theatre<span>Akhil Bharatiya Marathi Natya Parishad · 2025 · Director of PG &amp; Convenor, Hislop Performing Arts</span></div>
-      <div>Dr. Prantik Banerjee - 1st Prize, Wingword International Poetry Competition<span>Department of English · 2025</span></div>
-      <div>Dr. Hariom Puniyani - Best Teacher Award<span>RTM Nagpur University · Teacher's Day</span></div>
-      <div>Prasenjit Yadav (alumnus, Biotechnology) - "Photographer's Photographer Award"<span>National Geographic</span></div>
+
+
+    <div class="toppers26" id="hsc-2026">
+      <div class="toppers26__head"><div><p class="label">Junior College · HSC 2026</p><h3 class="h2 h2--sm">Our Class 12 top performers</h3><p class="lead">Every Junior College stream produced 90%-plus scorers - led by Kunj Bais, Arts Topper of the Nagpur Division.</p></div>
+        <a class="toppers26__press" href="images/press-shantanu.jpg" target="_blank" rel="noopener"><img src="images/press-shantanu.jpg" alt="Newspaper coverage of Shantanu Mundhada’s CA Foundation result" loading="lazy"><span>Shantanu’s AIR 13 in the city papers · open ↗</span></a></div>
+      <div class="toppers26__boards"><div class="tboard"><h3>Arts stream</h3><ol><li><span class="tb__rank">1</span><span class="tb__name">Kunj Bais</span><b>95%</b></li><li><span class="tb__rank">2</span><span class="tb__name">Jaina Tirpude</span><b>93.83%</b></li><li><span class="tb__rank">3</span><span class="tb__name">Stutee Mane</span><b>92.67%</b></li><li><span class="tb__rank">4</span><span class="tb__name">Dishita Motwani</span><b>91.67%</b></li><li><span class="tb__rank">5</span><span class="tb__name">Tanvi Yadav</span><b>90.83%</b></li><li><span class="tb__rank">6</span><span class="tb__name">Aditi Tupatkar</span><b>90.17%</b></li><li><span class="tb__rank">7</span><span class="tb__name">Palak Shyamkuwar</span><b>90%</b></li><li><span class="tb__rank">8</span><span class="tb__name">Mugdha Sonkhaskar</span><b>90%</b></li><li><span class="tb__rank">9</span><span class="tb__name">Kanishk Parmar</span><b>90%</b></li></ol></div><div class="tboard"><h3>Commerce stream</h3><ol><li><span class="tb__rank">1</span><span class="tb__name">Shantanu Girish Mundhada</span><b>94.83%</b></li><li><span class="tb__rank">2</span><span class="tb__name">Jupreet Kaur Kalra</span><b>94.5%</b></li><li><span class="tb__rank">3</span><span class="tb__name">Ankit G. Basiwar</span><b>92.5%</b></li><li><span class="tb__rank">4</span><span class="tb__name">Tanisha S. Maity</span><b>92.33%</b></li><li><span class="tb__rank">5</span><span class="tb__name">Malay Sanjay Gupta</span><b>92.33%</b></li><li><span class="tb__rank">6</span><span class="tb__name">Sanchira R. Chikate</span><b>92.17%</b></li><li><span class="tb__rank">7</span><span class="tb__name">Chahat S. Narayani</span><b>91.5%</b></li><li><span class="tb__rank">8</span><span class="tb__name">Siddhant Mangesh Pure</span><b>90.33%</b></li><li><span class="tb__rank">9</span><span class="tb__name">Anushree A. Santra</span><b>90.17%</b></li><li><span class="tb__rank">10</span><span class="tb__name">Damanjeet Kaur Babra</span><b>90%</b></li><li><span class="tb__rank">11</span><span class="tb__name">Harsh P. Khaparde</span><b>90%</b></li></ol></div><div class="tcol"><div class="tboard"><h3>Science stream</h3><ol><li><span class="tb__rank">1</span><span class="tb__name">Vaishnavi Sapre</span><b>90.33%</b></li></ol></div><div class="tmini"><img src="images/jc-vaibhavi.jpg" alt="Vaibhavi Shreevardhan Sapre" loading="lazy" data-focus="0.395 0.346"><div><b>99.89</b><span>percentile in NEET 2025</span><strong>Vaibhavi Shreevardhan Sapre</strong></div></div><div class="tmini tmini--dark"><img src="images/jc-shantanu.jpg" alt="Shantanu Girish Mundhada" loading="lazy" data-focus="0.496 0.452"><div><b>AIR 13</b><span>CA Foundation · Vidarbha Topper</span><strong>Shantanu Girish Mundhada</strong></div></div></div></div>
     </div>
-    <h3 class="h3" style="margin-top:44px">On stage: Hislop Centre for Performing Arts</h3>
-    <p class="lead" style="margin-top:8px">The Athenaeum produces full-length plays with Nagpur's Kala Natya Mandir - and they play to packed houses.</p>
-    <div class="plist" style="margin-top:14px">
-      <div><strong style="font-weight:inherit"><em>Samantar</em> (Marathi) - adapted from Reginald Rose's <em>12 Angry Men</em></strong><span>Shalom auditorium, Hislop College · 4 Oct 2026 · adapted and directed by Ninad Gahane</span></div>
-      <div><strong style="font-weight:inherit"><em>Uss Raat Ki Baat</em> (Hindi) - Harold Pinter's <em>The Collection</em></strong><span>Tamarind Hall, Chitnavis Centre · 21 Dec 2025 · a full house, covered in the city press</span></div>
-    </div>
-    <div class="gallery">
-      <img src="images/ach-aiu-central-zone.jpg" alt="Hislop prize-winners at the AIU Central Zone youth festival 2025-26" loading="lazy" data-focus="0.51 0.268">
-      <img src="images/ach-folk-dance.jpg" alt="Hislop folk dance team at Yuvarang" loading="lazy">
-      <img src="images/hon-best-students-2023-24.jpg" alt="RTMNU Best Students of the Year 2023-24 Kamakshi Hampiholi and Mohit Sarkar" loading="lazy" data-focus="0.53 0.461">
-      <img src="images/fac-supantha.jpg" alt="Prof. Supantha Bhattacharya receiving the Lifetime Achievement Award" loading="lazy" data-focus="0.534 0.426">
-      <img src="images/hon-indrani.jpg" alt="Indrani Indurkar performing Indian classical dance at Yuvarang 2025" loading="lazy" data-focus="0.55 0.35">
-      <img src="images/fac-prantik.jpg" alt="Dr. Prantik Banerjee, winner of the Wingword International Poetry Competition 2025" loading="lazy" data-focus="0.547 0.195">
-      <img src="images/ach-sindhu-quiz.jpg" alt="Hislop quiz team with their prizes" loading="lazy">
-      <img src="images/ach-yuvarang-2024-trophies.jpg" alt="The Yuvarang 2024 winner's trophy and prizes" loading="lazy">
+    <div class="stagebill">
+      <div class="stagebill__head">
+        <p class="label label--light">On stage · Hislop Centre for Performing Arts</p>
+        <h3 class="h2 h2--sm">Full houses, two languages, one stage.</h3>
+        <p>The Athenaeum produces full-length plays with Nagpur’s Kala Natya Mandir - and they play to packed auditoriums.</p>
+      </div>
+      <div class="bills">
+        <article class="bill"><img class="bill__img" src="images/stage-samantar.jpg" alt="The cast of Samantar on stage" loading="lazy"><span class="bill__lang">Marathi</span><h4><em>Samantar</em></h4><p>Adapted from Reginald Rose’s <em>12 Angry Men</em> · adapted &amp; directed by Ninad Gahane</p><dl><div><dt>When</dt><dd>4 Oct 2026</dd></div><div><dt>Where</dt><dd>Shalom auditorium, Hislop College</dd></div></dl></article>
+        <article class="bill"><img class="bill__img" src="images/stage-uss-raat-ki-baat.jpg" alt="A scene from Uss Raat Ki Baat" loading="lazy"><span class="bill__lang">Hindi</span><h4><em>Uss Raat Ki Baat</em></h4><p>Harold Pinter’s <em>The Collection</em> · a full house, covered in the city press</p><dl><div><dt>When</dt><dd>21 Dec 2025</dd></div><div><dt>Where</dt><dd>Tamarind Hall, Chitnavis Centre</dd></div></dl></article>
+      </div>
+      <div class="press">
+        <p class="label label--light">In the press</p>
+        <div class="clips"><a class="clip" href="images/press-samantar.jpg" target="_blank" rel="noopener"><span class="clip__img"><img src="images/press-samantar.jpg" alt="Newspaper clipping: From prejudice to justice, ‘Samantar’ keeps viewers hooked" loading="lazy"></span><strong>“From prejudice to justice, ‘Samantar’ keeps viewers hooked”</strong><small>English daily · Oct 2026 · open ↗</small></a><a class="clip" href="images/press-uss-raat-hindi.jpg" target="_blank" rel="noopener"><span class="clip__img"><img src="images/press-uss-raat-hindi.jpg" alt="Newspaper clipping: थिएटर की जादुई रात ने बांधा समां" loading="lazy"></span><strong>“थिएटर की जादुई रात ने बांधा समां”</strong><small>Hindi daily · Dec 2025 · open ↗</small></a><a class="clip" href="images/press-uss-raat-en.jpg" target="_blank" rel="noopener"><span class="clip__img"><img src="images/press-uss-raat-en.jpg" alt="Newspaper clipping: Hislop College, Kala Natya Mandir present play ‘Uss Raat ki Baat’" loading="lazy"></span><strong>“Hislop College, Kala Natya Mandir present play ‘Uss Raat ki Baat’”</strong><small>English daily · Dec 2025 · open ↗</small></a><a class="clip" href="images/press-uss-raat-preview.jpg" target="_blank" rel="noopener"><span class="clip__img"><img src="images/press-uss-raat-preview.jpg" alt="Newspaper clipping: Drama ‘Uss Raat Ki Baat’ to be staged today at Chitnavis Centre" loading="lazy"></span><strong>“Drama ‘Uss Raat Ki Baat’ to be staged today at Chitnavis Centre”</strong><small>English daily · 21 Dec 2025 · open ↗</small></a></div>
+      </div>
     </div>
   </div>
 </section>
@@ -208,6 +231,16 @@
   </div>
 </section>
 
+<section class="white section" id="stories">
+  <div class="container">
+    <p class="label">Hislop in the news</p>
+    <h2 class="h2">Stories written about us</h2>
+    <p class="lead">Features and reports on the college from newspapers and city media. Each opens on the publisher’s site.</p>
+    <!-- EDIT: add a story by copying one <a class="story"> block below -->
+    <div class="stories"><a class="story story--feat reveal" href="https://timesofindia.indiatimes.com/city/nagpur/133-yrs-old-still-young-at-core/articleshow/52284611.cms" target="_blank" rel="noopener"><span class="story__top"><span class="story__pub">Times of India</span><span class="story__tag">Heritage</span></span><strong>“133 yrs old, still young at core”</strong><span class="story__txt">A feature on Nagpur’s oldest college as it turned 133.</span><span class="story__meta">2016<em>Read on Times of India ↗</em></span></a><a class="story reveal" href="https://www.nagpurtoday.in/?p=106494" target="_blank" rel="noopener"><span class="story__top"><span class="story__pub">Nagpur Today</span><span class="story__tag">Heritage</span></span><strong>UGC grants Hislop College heritage status</strong><span class="story__txt">One of the city’s oldest colleges gets UGC heritage status, making it eligible for support to conserve its century-old campus.</span><span class="story__meta">2015<em>Read on Nagpur Today ↗</em></span></a><a class="story reveal" href="https://istampgallery.com/?p=22084" target="_blank" rel="noopener"><span class="story__top"><span class="story__pub">iStampGallery</span><span class="story__tag">Milestone</span></span><strong>A postage stamp for Hislop College</strong><span class="story__txt">The Department of Posts issued a commemorative stamp on the college, one of the first in Nagpur.</span><span class="story__meta">17 Sep 2018<em>Read on iStampGallery ↗</em></span></a><a class="story reveal" href="https://www.nationnext.com/?p=2845" target="_blank" rel="noopener"><span class="story__top"><span class="story__pub">Nation Next</span><span class="story__tag">Students</span></span><strong>The Hislopian wins a third time in a row</strong><span class="story__txt">The college magazine took first prize in RTM Nagpur University’s inter-collegiate competition for the third consecutive year.</span><span class="story__meta">Campus<em>Read on Nation Next ↗</em></span></a><a class="story reveal" href="https://www.nationnext.com/?p=1114" target="_blank" rel="noopener"><span class="story__top"><span class="story__pub">Nation Next</span><span class="story__tag">Campus life</span></span><strong>Athena brings out the best in Nagpur students</strong><span class="story__txt">Hislop’s six-day inter-collegiate fest drew around 2,000 students from schools and colleges across the city.</span><span class="story__meta">2017-18<em>Read on Nation Next ↗</em></span></a><a class="story reveal" href="https://www.nationnext.com/?p=1318" target="_blank" rel="noopener"><span class="story__top"><span class="story__pub">Nation Next</span><span class="story__tag">Academics</span></span><strong>Indian Heritage in Chemistry</strong><span class="story__txt">A one-day national conference hosted with IGNOU, with leading chemists among the speakers.</span><span class="story__meta">Conference<em>Read on Nation Next ↗</em></span></a></div>
+  </div>
+</section>
+
 </main>
 
 <!-- ================= FOOTER ================= -->
@@ -225,6 +258,9 @@
         <ul>
           <li><a href="about.html">About Hislop</a></li>
           <li><a href="programmes.html">Programmes</a></li>
+          <li><a href="courses.html">All courses (A-Z)</a></li>
+          <li><a href="fees.html">Fees &amp; scholarships</a></li>
+          <li><a href="student-support.html">Student support</a></li>
           <li><a href="admissions.html">Admissions 2026-27</a></li>
           <li><a href="campus-tour.html">Virtual campus tour</a></li>
           <li><a href="alumni.html">Alumni &amp; HISCAAN</a></li>
