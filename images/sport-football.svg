@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+<defs>
+<radialGradient id="g" cx="72%" cy="22%" r="85%"><stop offset="0" stop-color="#5e1626"/><stop offset=".55" stop-color="#3a0d16"/><stop offset="1" stop-color="#151012"/></radialGradient>
+<pattern id="p" width="36" height="36" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><path d="M0 0v36" stroke="#fff" stroke-opacity=".045" stroke-width="2"/></pattern>
+<radialGradient id="h" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#D9B46A" stop-opacity=".28"/><stop offset="1" stop-color="#D9B46A" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="800" height="600" fill="url(#g)"/><rect width="800" height="600" fill="url(#p)"/>
+<circle cx="400" cy="300" r="230" fill="url(#h)"/>
+<circle cx="400" cy="300" r="170" fill="none" stroke="#D9B46A" stroke-opacity=".25" stroke-width="2" stroke-dasharray="4 10"/>
+<g fill="none" stroke="#D9B46A" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"><circle cx="400" cy="300" r="125"/><path d="M400 245l52 38-20 61h-64l-20-61z"/><path d="M400 245v-70M452 283l66-22M432 344l40 57M368 344l-40 57M348 283l-66-22"/></g>
+</svg>
